@@ -1,13 +1,11 @@
 {
- "no": 6,
- "ad": "v6",
+ "no": 7,
+ "ad": "v7",
  "tarih": "30.11.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "4941bd6fc9fd46450eb6958d21a7595efd1ac4f65f9dd276dc00b77ff9f8bf86",
+ "sha256": "368363e8e830219f62f1e66df1556c619377af517120f10c6ed222ac782d9342",
  "notlar": [
-  "Ana sayfada \"Hazırlayan\" çubuğu ekranın altında sabit durur; klasör sayısı artsa da kaymaz.",
-  "\"Önceki sürümden oyunlarımı getir\" ve \"Drive için tek dosya\" düğmeleri yan panele taşındı; üstteki sarı uyarı kartı kaldırıldı.",
-  "Sayfa düzenlerinde kart ve yan panel ekranın altına kadar uzar; boş alan kalmaz.",
-  "Program açık kaldığında da 30 dakikada bir yeni sürüm denetlenir; yüklemek sizin seçiminizdir."
+  "Hazırlayan yazısı \"Mehmet Ali Sukas, DKAB öğretmeni\" olarak güncellendi.",
+  "Kullanım Rehberi'nin son sayfasına görüş ve öneri e-posta adresi eklendi."
  ]
 }
