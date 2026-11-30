@@ -1,11 +1,14 @@
 {
- "no": 7,
- "ad": "v7",
+ "no": 8,
+ "ad": "v8",
  "tarih": "30.11.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "368363e8e830219f62f1e66df1556c619377af517120f10c6ed222ac782d9342",
+ "sha256": "3aa1bbbf786222e1455b3aaad36758cca96933931e558380a8b4750723cba969",
  "notlar": [
-  "Hazırlayan yazısı \"Mehmet Ali Sukas, DKAB öğretmeni\" olarak güncellendi.",
-  "Kullanım Rehberi'nin son sayfasına görüş ve öneri e-posta adresi eklendi."
+  "Her soruda şık sayısı serbest: \"Şık ekle\" ve \"Son şıkkı sil\" düğmeleriyle 2'den 26'ya kadar (ilkokul 3, ortaokul 4, lise 5 şıklı gibi).",
+  "Yeni \"Şıklar soru resminde\" düğmesi: soru resminin içinde şıklar varsa şık yazılmaz; öğrenci resme bakıp yalnız A-B-C-D-E harfini seçer.",
+  "Bütün oyunlar 3, 5, 8 şıkla ve harf modunda denendi; Labirent'e E-H kapıları, Zıplayan Kahraman'a fazladan platformlar eklendi.",
+  "Word/PDF/metin ve Excel'den soru aktarırken E ve sonraki şıklar da alınıyor.",
+  "Kullanım Rehberi güncellendi."
  ]
 }
