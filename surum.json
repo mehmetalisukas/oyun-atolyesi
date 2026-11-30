@@ -1,13 +1,13 @@
 {
- "no": 5,
- "ad": "v5",
+ "no": 6,
+ "ad": "v6",
  "tarih": "30.11.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "4018a0828a98b494eef881c6a139d7ca5467481ac7a0395ea13636ccdb97dafe",
+ "sha256": "4941bd6fc9fd46450eb6958d21a7595efd1ac4f65f9dd276dc00b77ff9f8bf86",
  "notlar": [
-  "Yeni \"Sayfa düzeni\" seçeneği: Tema penceresinden 5 ana sayfa düzeninden birini seçin (Birleşik, Klasik, İki sütun, Sol çubuk, Tahta dostu).",
-  "Ana sayfada \"Görünüm\" ve \"Sırala\" artık açılır menü; ekranda daha az yer kaplıyor.",
-  "Yeni varsayılan düzen \"Birleşik\"; isteyen Klasik düzene dönebilir.",
-  "Düzen seçiminiz bu bilgisayarda hatırlanır; oyunlarınıza dokunulmaz."
+  "Ana sayfada \"Hazırlayan\" çubuğu ekranın altında sabit durur; klasör sayısı artsa da kaymaz.",
+  "\"Önceki sürümden oyunlarımı getir\" ve \"Drive için tek dosya\" düğmeleri yan panele taşındı; üstteki sarı uyarı kartı kaldırıldı.",
+  "Sayfa düzenlerinde kart ve yan panel ekranın altına kadar uzar; boş alan kalmaz.",
+  "Program açık kaldığında da 30 dakikada bir yeni sürüm denetlenir; yüklemek sizin seçiminizdir."
  ]
 }
