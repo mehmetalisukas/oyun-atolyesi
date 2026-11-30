@@ -1,14 +1,12 @@
 {
- "no": 8,
- "ad": "v8",
+ "no": 9,
+ "ad": "v9",
  "tarih": "30.11.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "3aa1bbbf786222e1455b3aaad36758cca96933931e558380a8b4750723cba969",
+ "sha256": "034a7a2cbf6c3e566f9a35cceb6253b5e19ed70b708710707a3d64a02d6a119d",
  "notlar": [
-  "Her soruda şık sayısı serbest: \"Şık ekle\" ve \"Son şıkkı sil\" düğmeleriyle 2'den 26'ya kadar (ilkokul 3, ortaokul 4, lise 5 şıklı gibi).",
-  "Yeni \"Şıklar soru resminde\" düğmesi: soru resminin içinde şıklar varsa şık yazılmaz; öğrenci resme bakıp yalnız A-B-C-D-E harfini seçer.",
-  "Bütün oyunlar 3, 5, 8 şıkla ve harf modunda denendi; Labirent'e E-H kapıları, Zıplayan Kahraman'a fazladan platformlar eklendi.",
-  "Word/PDF/metin ve Excel'den soru aktarırken E ve sonraki şıklar da alınıyor.",
-  "Kullanım Rehberi güncellendi."
+  "Telefonda soru resimleri büyütülebiliyor: resmin köşesinde \"Büyüt\" yazısı, açılan pencerede iki parmakla yakınlaştırma, kaydırma, çift dokunuşla büyütme ve \"+ Büyüt / − Küçült / Sığdır / Kapat\" düğmeleri.",
+  "Doğru mu Yanlış mı ve soru tekrarı ekranlarındaki resimler de büyütülebiliyor.",
+  "Telefon dik tutulurken oyun açılırsa \"Telefonu yan çevirin\" uyarısı ve \"Yatay yap\" düğmesi çıkıyor (Android'de ekranı yatay kilitler)."
  ]
 }
