@@ -32,7 +32,7 @@ ul{margin:6px 0 0 20px}
 @media(max-width:820px),(pointer:coarse) and (max-width:1100px){.tel-uyari{display:block}}
 @media(max-width:820px){.sistem{grid-template-columns:1fr}}
 .rehber{grid-column:auto}
-.alt{text-align:center;font-size:14px;color:#7a5a44}.alt a{color:#cf5a22}
+.sayac{font-weight:800;color:#2b8a3e}.alt{text-align:center;font-size:14px;color:#7a5a44}.alt a{color:#cf5a22}
 .tel-kart{border:3px solid #fcc419;background:#fffdf0}
 .genis2{grid-column:1/-1}.tel-btn{font-size:22px!important;padding:16px 12px!important;background:linear-gradient(#2f9e44,#237a34);color:#fff;box-shadow:0 5px 0 #1a5c27;font-size:26px;padding:22px 14px}
 .tel-adim{list-style:none;counter-reset:t;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
@@ -46,9 +46,10 @@ ul{margin:6px 0 0 20px}
 <main>
 
 <section class="kart"><h2>1. Programı indirin</h2><div class="indir">
-<a class="btn ana genis" href="indir/oyun-atolyesi.zip" download="Oyun-Atolyesi.zip">Programı indir (zip)<small>Program, kullanım rehberi ve yardımcı dosyalar bir arada · 21,5 MB</small></a>
+<a class="btn ana genis" href="https://github.com/mehmetalisukas/oyun-atolyesi/releases/latest/download/Oyun-Atolyesi.zip">Programı indir (zip)<small>Program, kullanım rehberi ve yardımcı dosyalar bir arada · 21,5 MB</small></a>
 <a class="btn tel-btn genis2" href="Oyun-Atolyesi.html">Cep telefonu / tablet: zipsiz hemen aç<small>İndirme yok · yardımcı program yok · doğrudan tarayıcıda açılır</small></a>
-</div><p class="ortala">Bilgisayar için düğmeye bir kez basın; <b>zip</b> dosyası <b>İndirilenler</b> klasörüne iner.</p>
+</div><p class="ortala sayac" id="sayac" hidden></p>
+<p class="ortala">Bilgisayar için düğmeye bir kez basın; <b>zip</b> dosyası <b>İndirilenler</b> klasörüne iner.</p>
 <p class="not"><b>Not:</b> Hazırladığınız oyunlar o telefonun tarayıcısında saklanır. Fotoğraftan/PDF'den soru okuma gibi bazı bilgisayar özellikleri telefonda yoktur. Yeni sürümler kendiliğinden gelir. Telefonda kolay açılsın isterseniz Chrome'da <b>üç nokta → Ana ekrana ekle</b> (iPhone'da Safari'de <b>Paylaş → Ana Ekrana Ekle</b>) deyin; telefonu <b>yan çevirmeyi</b> unutmayın.</p>
 <p class="not"><b>Akıllı tahtada oyun oynatmak istiyorsanız:</b> yukarıdaki turuncu düğmeden <b>zip'li sürümü indirin</b> (aşağıdaki "Akıllı tahta (Pardus)" adımlarına bakın). Telefon düğmesi yalnızca cep telefonu ve tablet içindir.</p></section>
 <section class="kart"><h2>2. Zip'i açın, programı çalıştırın</h2>
@@ -65,4 +66,11 @@ ul{margin:6px 0 0 20px}
 </div></section>
 <section class="kart"><h2>Bu sürümde yenilikler</h2><ul><li>Ana sayfada &quot;Yeni oyun hazırla&quot; düğmesinin altında simgeli oyun türü kartları: Milyoner, Labirent, Kule Kur, Zıplayan Kahraman, Doğru mu Yanlış mı.</li><li>Karta dokununca soru yazma ekranı doğrudan o oyunla açılır; &quot;Tüm oyunları gör&quot; kartı bütün oyun türlerini gösterir.</li><li>Telefonda kartlar iki sütun, simge solda ad sağda görünür.</li></ul></section>
 <p class="alt">Hazırlayan: <b>Mehmet Ali Sukas</b>, DKAB öğretmeni · Görüş ve önerileriniz için: <a href="mailto:mehmetalisukas@gmail.com">mehmetalisukas@gmail.com</a></p>
-</main></body></html>
+</main>
+<script>
+fetch("https://api.github.com/repos/mehmetalisukas/oyun-atolyesi/releases").then(r=>r.json()).then(L=>{
+var n=0;L.forEach(function(r){(r.assets||[]).forEach(function(a){n+=a.download_count||0})});
+var e=document.getElementById("sayac");if(e&&n>0){e.textContent="Şu ana kadar "+n.toLocaleString("tr-TR")+" kez indirildi";e.hidden=false}
+}).catch(function(){});
+</script>
+</body></html>
