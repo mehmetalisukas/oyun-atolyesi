@@ -1,12 +1,12 @@
 {
- "no": 9,
- "ad": "v9",
- "tarih": "30.11.2026",
+ "no": 10,
+ "ad": "v10",
+ "tarih": "02.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "034a7a2cbf6c3e566f9a35cceb6253b5e19ed70b708710707a3d64a02d6a119d",
+ "sha256": "79ff2b46c0adf7b8f24bdbf196ebb587f7737ed304f6a9d74160b731d895d099",
  "notlar": [
-  "Telefonda soru resimleri büyütülebiliyor: resmin köşesinde \"Büyüt\" yazısı, açılan pencerede iki parmakla yakınlaştırma, kaydırma, çift dokunuşla büyütme ve \"+ Büyüt / − Küçült / Sığdır / Kapat\" düğmeleri.",
-  "Doğru mu Yanlış mı ve soru tekrarı ekranlarındaki resimler de büyütülebiliyor.",
-  "Telefon dik tutulurken oyun açılırsa \"Telefonu yan çevirin\" uyarısı ve \"Yatay yap\" düğmesi çıkıyor (Android'de ekranı yatay kilitler)."
+  "Ana sayfada \"Yeni oyun hazırla\" düğmesinin altında simgeli oyun türü kartları: Milyoner, Labirent, Kule Kur, Zıplayan Kahraman, Doğru mu Yanlış mı.",
+  "Karta dokununca soru yazma ekranı doğrudan o oyunla açılır; \"Tüm oyunları gör\" kartı bütün oyun türlerini gösterir.",
+  "Telefonda kartlar iki sütun, simge solda ad sağda görünür."
  ]
 }
