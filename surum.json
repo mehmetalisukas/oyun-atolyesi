@@ -1,13 +1,12 @@
 {
- "no": 12,
- "ad": "v12",
+ "no": 13,
+ "ad": "v13",
  "tarih": "02.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "a4b19462632b39ebe913e5fcc87fe987b17c198900c079de289400ac7fe62f7d",
+ "sha256": "74dac84c8f06b9892716554fa807d258dc72e55916f4502e58d66b6bcf7f5919",
  "notlar": [
-  "Klasik sayfa düzeninde üst bant yeniden düzenlendi: üstte Gezinme, başlık ve Görünüm; altta Hazırla (Yeni oyun hazırla en solda) ve Kayıt grupları. Büyük üç düğmelik satır kaldırıldı, oyun türleri ekrana sığıyor.",
-  "Gezinme grubunda Geri düğmesinin yanına İleri düğmesi eklendi.",
-  "Klasik düzende de Görünüm ve Sırala açılır menü oldu.",
-  "Ana sayfaya Bulmaca eklendi; ana sayfada 10 oyun türü simgeleriyle görünüyor."
+  "Kenar çubuğunda Ana sayfa düğmesi üstte tam genişlikte; Geri ve İleri altında yan yana.",
+  "Geri ve İleri düğmeleri krem tonlarıyla belirginleştirildi: etkin düğme dolu şeftali krem, pasif düğme soluk krem (bütün sayfa düzenlerinde).",
+  "İki sütun düzeninde üstteki Ana sayfa düğmesi daha geniş."
  ]
 }
