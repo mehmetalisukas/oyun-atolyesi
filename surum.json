@@ -1,12 +1,11 @@
 {
- "no": 10,
- "ad": "v10",
+ "no": 11,
+ "ad": "v11",
  "tarih": "02.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "79ff2b46c0adf7b8f24bdbf196ebb587f7737ed304f6a9d74160b731d895d099",
+ "sha256": "6b354fb999be02ba91e47a5476e2a287142b799b5e9e847ebfb1959122b2c181",
  "notlar": [
-  "Ana sayfada \"Yeni oyun hazırla\" düğmesinin altında simgeli oyun türü kartları: Milyoner, Labirent, Kule Kur, Zıplayan Kahraman, Doğru mu Yanlış mı.",
-  "Karta dokununca soru yazma ekranı doğrudan o oyunla açılır; \"Tüm oyunları gör\" kartı bütün oyun türlerini gösterir.",
-  "Telefonda kartlar iki sütun, simge solda ad sağda görünür."
+  "Ana sayfada en çok kullanılan 9 oyun türü simgeleriyle hazır: Yarışma, Milyoner, Cevabı Yaz, Kelime Avı, Hafıza Kartları, Eşleştir, Doğru mu Yanlış mı, Eksik Kelime, Adam Asmaca ve Bulmaca.",
+  "Karta dokununca soru yazma ekranı doğrudan o oyunla açılır; \"Tüm oyunları gör\" kartı bütün oyun türlerini gösterir."
  ]
 }
