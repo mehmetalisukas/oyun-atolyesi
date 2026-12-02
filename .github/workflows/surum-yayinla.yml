@@ -1,0 +1,21 @@
+name: Sürüm yayınla (indirme sayacı için)
+on:
+  push:
+    branches: [main]
+    paths: ["surum.json", ".github/workflows/surum-yayinla.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sürümü oluştur ve zip'i ekle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          AD=$(python3 -c "import json;print(json.load(open('surum.json'))['ad'])")
+          if gh release view "$AD" >/dev/null 2>&1; then echo "$AD zaten var"; exit 0; fi
+          cp indir/oyun-atolyesi.zip Oyun-Atolyesi.zip
+          gh release create "$AD" Oyun-Atolyesi.zip --title "Oyun Atölyesi $AD" --notes "İndirme sayfası: https://mehmetalisukas.github.io/oyun-atolyesi/" --latest
