@@ -1,12 +1,16 @@
 {
- "no": 13,
- "ad": "v13",
- "tarih": "02.12.2026",
+ "no": 14,
+ "ad": "v14",
+ "tarih": "04.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "74dac84c8f06b9892716554fa807d258dc72e55916f4502e58d66b6bcf7f5919",
+ "sha256": "58ea495f240e18f6123ded1584926ebc813d11a81abbcfc804317fd12ae342ef",
  "notlar": [
-  "Kenar çubuğunda Ana sayfa düğmesi üstte tam genişlikte; Geri ve İleri altında yan yana.",
-  "Geri ve İleri düğmeleri krem tonlarıyla belirginleştirildi: etkin düğme dolu şeftali krem, pasif düğme soluk krem (bütün sayfa düzenlerinde).",
-  "İki sütun düzeninde üstteki Ana sayfa düğmesi daha geniş."
+  "Sonuç penceresi artık hiçbir oyunda örtülmüyor (Penaltı, Basket Atışı, Kutuyu Aç, Çarkıfelek, Kırmızı Işık).",
+  "Basket ve Penaltı'da cevap doğru ama atış kaçınca turuncu uyarıyla \"Cevap doğru, top girmedi\" yazıyor.",
+  "Telefonda: yan çevirme uyarısı pencereyi örtmüyor, yatay telefonda pencere ekrana sığıyor, Kelime Avı tablosu, Yarış şıkları, İzle ve Ezberle kelimeleri, takım adları ve üst düğmeler düzeldi.",
+  "Mini Maden, Kakao Kulübesi ve Canavar Savaşı'nda telefonda soru penceresi tam ekran açılıyor.",
+  "Soru hazırlama ekranında telefonda sekmeler 2×2 dizildi.",
+  "Beraberlikte \"Berabere: …\" yazıyor; Zıplayan Kahraman'da şıklar A-B üstte.",
+  "Ateş ve Su oyununun kalan eski kodu kaldırıldı."
  ]
 }
