@@ -1,16 +1,14 @@
 {
- "no": 14,
- "ad": "v14",
- "tarih": "04.12.2026",
+ "no": 15,
+ "ad": "v15",
+ "tarih": "05.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "58ea495f240e18f6123ded1584926ebc813d11a81abbcfc804317fd12ae342ef",
+ "sha256": "536cdb3193015b30eaf7fab015a3c72b35a818159e339091ea901c2ed2272b16",
  "notlar": [
-  "Sonuç penceresi artık hiçbir oyunda örtülmüyor (Penaltı, Basket Atışı, Kutuyu Aç, Çarkıfelek, Kırmızı Işık).",
-  "Basket ve Penaltı'da cevap doğru ama atış kaçınca turuncu uyarıyla \"Cevap doğru, top girmedi\" yazıyor.",
-  "Telefonda: yan çevirme uyarısı pencereyi örtmüyor, yatay telefonda pencere ekrana sığıyor, Kelime Avı tablosu, Yarış şıkları, İzle ve Ezberle kelimeleri, takım adları ve üst düğmeler düzeldi.",
-  "Mini Maden, Kakao Kulübesi ve Canavar Savaşı'nda telefonda soru penceresi tam ekran açılıyor.",
-  "Soru hazırlama ekranında telefonda sekmeler 2×2 dizildi.",
-  "Beraberlikte \"Berabere: …\" yazıyor; Zıplayan Kahraman'da şıklar A-B üstte.",
-  "Ateş ve Su oyununun kalan eski kodu kaldırıldı."
+  "Yeni oyun: Cümle Kur. Karışık kelimeleri doğru sıraya dizerek cümleyi kurun (tek kişi, takımlı ve sanal oyunculu; 3 tema; 2 örnek oyun).",
+  "Labirent her soruda yeni şekil alır: ilk labirentler açık ve kolay, sorular ilerledikçe daha karmaşık; takipçiler de giderek artar ve hızlanır.",
+  "Penaltı'da kale daha uzakta ve gerçek oranlarında; ceza sahası çizgileri eklendi.",
+  "Ana sayfadaki oyun kartları 12 oldu; her ekranda eşit satırlara dizilir.",
+  "Hazırlayan bilgisi korunuyor: değiştirilirse ya da gizlenirse kendiliğinden geri gelir ve uyarı çıkar."
  ]
 }
