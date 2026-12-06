@@ -1,13 +1,11 @@
 {
- "no": 20,
- "ad": "v20",
- "tarih": "06.12.2026",
+ "no": 21,
+ "ad": "v21",
+ "tarih": "07.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "567bc4d495becfcb8183bb34aa04bc9c9aa9ad1e84cc2040d2f5e69ea1a3a853",
+ "sha256": "cc0ef4c8a4932b8ddace5c22c4e044dabecd5905a9096effdab10103bd986773",
  "notlar": [
-  "Penaltı: oyuncu topa birkaç adım geriden koşarak geliyor, bacağını gerip vuruyor; vuruştan sonra düz duruyor.",
-  "Penaltı: top daha gerçekçi gidiyor (vuruşta hafif ezilme, giderek yavaşlama, yerden alçak / havadan kavisli şut, hafif falso).",
-  "Ana sayfa (Klasik düzen): “Hazırlayan” satırı hep en altta sabit; aradaki boş alan klasör ve oyunlara kaldı.",
-  "Sayfa altındaki taşıma düğmeleri tek satıra indi."
+  "Ana sayfa (Klasik düzen): “Önceki sürümden oyunlarımı getir” ve “Drive için tek dosya” düğmeleri de altta sabit; “Hazırlayan” satırıyla aynı şeritte durur.",
+  "Alt şerit ek yer kaplamaz; klasör ve oyunlara daha çok alan kalır."
  ]
 }
