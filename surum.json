@@ -1,15 +1,13 @@
 {
- "no": 19,
- "ad": "v19",
+ "no": 20,
+ "ad": "v20",
  "tarih": "06.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "8432e74603778aba94723e7ceb475b02597bd415602a1feac003bd500f342c4e",
+ "sha256": "567bc4d495becfcb8183bb34aa04bc9c9aa9ad1e84cc2040d2f5e69ea1a3a853",
  "notlar": [
-  "Ana sayfa sıkıştırıldı: klasörler ve oyunlar sayfayı aşağı kaydırmadan görünüyor.",
-  "Oyun türü kutuları küçüldü ve tek sıraya indi; açıklama, kutunun üstüne gelince görünür.",
-  "“Buradasınız” etiketi ve klasör içindeki büyük “Geri dön” düğmeleri kaldırıldı; üstteki Geri / İleri düğmeleri kullanılır.",
-  "Klasör yolu, Seç, arama, Görünüm ve Sırala tek ince satırda toplandı.",
-  "Klasör içindeyken oyun türleri şeridi gizlenir; yer oyunlara kalır.",
-  "“Önceki sürümden oyunlarımı getir” düğmesi sayfanın altına alındı."
+  "Penaltı: oyuncu topa birkaç adım geriden koşarak geliyor, bacağını gerip vuruyor; vuruştan sonra düz duruyor.",
+  "Penaltı: top daha gerçekçi gidiyor (vuruşta hafif ezilme, giderek yavaşlama, yerden alçak / havadan kavisli şut, hafif falso).",
+  "Ana sayfa (Klasik düzen): “Hazırlayan” satırı hep en altta sabit; aradaki boş alan klasör ve oyunlara kaldı.",
+  "Sayfa altındaki taşıma düğmeleri tek satıra indi."
  ]
 }
