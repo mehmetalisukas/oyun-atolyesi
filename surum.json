@@ -1,14 +1,14 @@
 {
- "no": 15,
- "ad": "v15",
- "tarih": "05.12.2026",
+ "no": 16,
+ "ad": "v16",
+ "tarih": "06.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "536cdb3193015b30eaf7fab015a3c72b35a818159e339091ea901c2ed2272b16",
+ "sha256": "7bdef0d7e1c6657c665726db59d6b5924fd0bc3e0474fc367ef02b661cbdd79e",
  "notlar": [
-  "Yeni oyun: Cümle Kur. Karışık kelimeleri doğru sıraya dizerek cümleyi kurun (tek kişi, takımlı ve sanal oyunculu; 3 tema; 2 örnek oyun).",
-  "Labirent her soruda yeni şekil alır: ilk labirentler açık ve kolay, sorular ilerledikçe daha karmaşık; takipçiler de giderek artar ve hızlanır.",
-  "Penaltı'da kale daha uzakta ve gerçek oranlarında; ceza sahası çizgileri eklendi.",
-  "Ana sayfadaki oyun kartları 12 oldu; her ekranda eşit satırlara dizilir.",
-  "Hazırlayan bilgisi korunuyor: değiştirilirse ya da gizlenirse kendiliğinden geri gelir ve uyarı çıkar."
+  "Ana sayfa temaları yenilendi: 6 belirgin tema, her biri bütün sayfayı değiştirir (Kandil Gecesi artık gerçek koyu tema).",
+  "İki yeni sayfa düzeni: Vitrin (solda oyun türleri, sağda kitaplık) ve Sade (üç büyük düğme ve kitaplık). İki sütun ve Sol çubuk kaldırıldı.",
+  "Cümle Kur: Excel/CSV'den cümle aktarma düzeltildi (Cümle · İpucu · Süre).",
+  "Telefonda ana sayfadaki oyun kartlarının adları artık kesilmiyor.",
+  "Oyun giriş ekranına hazırlayan imzası eklendi; hazırlayan bilgisinin korunması güçlendirildi."
  ]
 }
