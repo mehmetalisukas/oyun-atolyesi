@@ -1,15 +1,15 @@
 {
- "no": 18,
- "ad": "v18",
+ "no": 19,
+ "ad": "v19",
  "tarih": "06.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "e864780244b1f1d06e08f8a6126f45309c9f000a3f71361b77e13c1d7ef1e23a",
+ "sha256": "8432e74603778aba94723e7ceb475b02597bd415602a1feac003bd500f342c4e",
  "notlar": [
-  "4, 5, 6, 7 ve 8. sınıf Din Kültürü: 25 ünitenin tamamına ders kitabına göre hazırlanmış oyunlar (her ünitede 11 oyun, toplam 275 oyun).",
-  "Her ünitede: Yarışma (50 soru), Milyoner (50 soru), Cevabı Yaz, Doğru/Yanlış, Eksik Kelime, Cümle Kur, Adam Asmaca, Kelime Avı, Bulmaca, Eşleştir, Hafıza Kartları.",
-  "Sorular 4. sınıftan 8. sınıfa doğru kademeli zorlaşır.",
-  "Eski örnek oyunlar silinmedi; “Örnek Oyunlar” klasörüne taşındı. Kendi hazırladığınız oyunlara dokunulmadı.",
-  "4. sınıf ünite klasörlerinin adları ders kitabındaki ünite adlarıyla eşitlendi.",
-  "Penaltı: Yeşil-Mavi çizgili forma eklendi."
+  "Ana sayfa sıkıştırıldı: klasörler ve oyunlar sayfayı aşağı kaydırmadan görünüyor.",
+  "Oyun türü kutuları küçüldü ve tek sıraya indi; açıklama, kutunun üstüne gelince görünür.",
+  "“Buradasınız” etiketi ve klasör içindeki büyük “Geri dön” düğmeleri kaldırıldı; üstteki Geri / İleri düğmeleri kullanılır.",
+  "Klasör yolu, Seç, arama, Görünüm ve Sırala tek ince satırda toplandı.",
+  "Klasör içindeyken oyun türleri şeridi gizlenir; yer oyunlara kalır.",
+  "“Önceki sürümden oyunlarımı getir” düğmesi sayfanın altına alındı."
  ]
 }
