@@ -1,14 +1,15 @@
 {
- "no": 16,
- "ad": "v16",
+ "no": 17,
+ "ad": "v17",
  "tarih": "06.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "7bdef0d7e1c6657c665726db59d6b5924fd0bc3e0474fc367ef02b661cbdd79e",
+ "sha256": "493b94a965c29d73b61717e63268176077bccf1979a01d7bd170405436ddfdcb",
  "notlar": [
-  "Ana sayfa temaları yenilendi: 6 belirgin tema, her biri bütün sayfayı değiştirir (Kandil Gecesi artık gerçek koyu tema).",
-  "İki yeni sayfa düzeni: Vitrin (solda oyun türleri, sağda kitaplık) ve Sade (üç büyük düğme ve kitaplık). İki sütun ve Sol çubuk kaldırıldı.",
-  "Cümle Kur: Excel/CSV'den cümle aktarma düzeltildi (Cümle · İpucu · Süre).",
-  "Telefonda ana sayfadaki oyun kartlarının adları artık kesilmiyor.",
-  "Oyun giriş ekranına hazırlayan imzası eklendi; hazırlayan bilgisinin korunması güçlendirildi."
+  "Penaltı: yeni kaleci ve vurucu çizimleri, kaleci topa uzanıyor, vurucu koşup vuruyor.",
+  "Penaltı: akıllı tahta için yeni şut biçimi “Kaleye dokun”: kalede istediğiniz yere dokunun, top oraya gitsin.",
+  "Penaltı: yedi forma rengi seçilebilir (oyun seçeneklerinden).",
+  "Basket Atışı: yeni oyuncu ve pota; top çemberden sekiyor, yerde zıplıyor. Telefonda güç çubuğu büyüdü.",
+  "Halat Çekme: çocuklar yeniden çizildi.",
+  "Kule Kur (Şato) ve Uçak (Ada) temaları yenilendi."
  ]
 }
