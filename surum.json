@@ -1,11 +1,12 @@
 {
- "no": 21,
- "ad": "v21",
+ "no": 22,
+ "ad": "v22",
  "tarih": "07.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "cc0ef4c8a4932b8ddace5c22c4e044dabecd5905a9096effdab10103bd986773",
+ "sha256": "fef42825bd9fd4c25c6fbd9d32797fa5161d32ca4577586cc10b8b5faf29d674",
  "notlar": [
-  "Ana sayfa (Klasik düzen): “Önceki sürümden oyunlarımı getir” ve “Drive için tek dosya” düğmeleri de altta sabit; “Hazırlayan” satırıyla aynı şeritte durur.",
-  "Alt şerit ek yer kaplamaz; klasör ve oyunlara daha çok alan kalır."
+  "Oyunun başında oyun biçimi (Tek kişi, Takımlarla, Sanal oyuncuyla) artık yalnız seçilir; seçilen kartta tik işareti çıkar.",
+  "Oyun seçeneklerinin altında ayrı, büyük bir başlatma düğmesi var: “Oyunu başlat”, “Takımları kur ve başla” ya da “Rakibi seç ve başla”.",
+  "Bütün oyunlarda başlatma düğmesi aynı yerde; “Nasıl oynanır?” sol sütunun altına taşındı."
  ]
 }
