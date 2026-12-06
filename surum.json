@@ -1,15 +1,15 @@
 {
- "no": 17,
- "ad": "v17",
+ "no": 18,
+ "ad": "v18",
  "tarih": "06.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "493b94a965c29d73b61717e63268176077bccf1979a01d7bd170405436ddfdcb",
+ "sha256": "e864780244b1f1d06e08f8a6126f45309c9f000a3f71361b77e13c1d7ef1e23a",
  "notlar": [
-  "Penaltı: yeni kaleci ve vurucu çizimleri, kaleci topa uzanıyor, vurucu koşup vuruyor.",
-  "Penaltı: akıllı tahta için yeni şut biçimi “Kaleye dokun”: kalede istediğiniz yere dokunun, top oraya gitsin.",
-  "Penaltı: yedi forma rengi seçilebilir (oyun seçeneklerinden).",
-  "Basket Atışı: yeni oyuncu ve pota; top çemberden sekiyor, yerde zıplıyor. Telefonda güç çubuğu büyüdü.",
-  "Halat Çekme: çocuklar yeniden çizildi.",
-  "Kule Kur (Şato) ve Uçak (Ada) temaları yenilendi."
+  "4, 5, 6, 7 ve 8. sınıf Din Kültürü: 25 ünitenin tamamına ders kitabına göre hazırlanmış oyunlar (her ünitede 11 oyun, toplam 275 oyun).",
+  "Her ünitede: Yarışma (50 soru), Milyoner (50 soru), Cevabı Yaz, Doğru/Yanlış, Eksik Kelime, Cümle Kur, Adam Asmaca, Kelime Avı, Bulmaca, Eşleştir, Hafıza Kartları.",
+  "Sorular 4. sınıftan 8. sınıfa doğru kademeli zorlaşır.",
+  "Eski örnek oyunlar silinmedi; “Örnek Oyunlar” klasörüne taşındı. Kendi hazırladığınız oyunlara dokunulmadı.",
+  "4. sınıf ünite klasörlerinin adları ders kitabındaki ünite adlarıyla eşitlendi.",
+  "Penaltı: Yeşil-Mavi çizgili forma eklendi."
  ]
 }
