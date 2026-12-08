@@ -16,6 +16,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           AD=$(python3 -c "import json;print(json.load(open('surum.json'))['ad'])")
-          if gh release view "$AD" >/dev/null 2>&1; then echo "$AD zaten var"; exit 0; fi
           cp indir/oyun-atolyesi.zip Oyun-Atolyesi.zip
+          # Aynı sürüm yeniden yüklenirse (numara değişmeden düzeltme) yalnız zip yenilenir
+          if gh release view "$AD" >/dev/null 2>&1; then gh release upload "$AD" Oyun-Atolyesi.zip --clobber; echo "$AD zip'i yenilendi"; exit 0; fi
           gh release create "$AD" Oyun-Atolyesi.zip --title "Oyun Atölyesi $AD" --notes "İndirme sayfası: https://mehmetalisukas.github.io/oyun-atolyesi/" --latest
