@@ -2,7 +2,7 @@ name: Sürüm yayınla (indirme sayacı için)
 on:
   push:
     branches: [main]
-    paths: ["surum.json", ".github/workflows/surum-yayinla.yml"]
+    paths: ["surum.json", "Oyun-Atolyesi.html", ".github/workflows/surum-yayinla.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,6 +17,7 @@ jobs:
         run: |
           AD=$(python3 -c "import json;print(json.load(open('surum.json'))['ad'])")
           cp indir/oyun-atolyesi.zip Oyun-Atolyesi.zip
-          # Aynı sürüm yeniden yüklenirse (numara değişmeden düzeltme) yalnız zip yenilenir
-          if gh release view "$AD" >/dev/null 2>&1; then gh release upload "$AD" Oyun-Atolyesi.zip --clobber; echo "$AD zip'i yenilendi"; exit 0; fi
-          gh release create "$AD" Oyun-Atolyesi.zip --title "Oyun Atölyesi $AD" --notes "İndirme sayfası: https://mehmetalisukas.github.io/oyun-atolyesi/" --latest
+          # Yalnız oynatacaklar için tek dosya (indirme bağlantısı: releases/latest/download/Oyun-Atolyesi.html)
+          # Aynı sürüm yeniden yüklenirse (numara değişmeden düzeltme) dosyalar yenilenir
+          if gh release view "$AD" >/dev/null 2>&1; then gh release upload "$AD" Oyun-Atolyesi.zip Oyun-Atolyesi.html --clobber; echo "$AD dosyaları yenilendi"; exit 0; fi
+          gh release create "$AD" Oyun-Atolyesi.zip Oyun-Atolyesi.html --title "Oyun Atölyesi $AD" --notes "İndirme sayfası: https://mehmetalisukas.github.io/oyun-atolyesi/" --latest
