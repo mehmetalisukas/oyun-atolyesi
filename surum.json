@@ -1,12 +1,15 @@
 {
- "no": 22,
- "ad": "v22",
- "tarih": "07.12.2026",
+ "no": 23,
+ "ad": "v23",
+ "tarih": "08.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "fef42825bd9fd4c25c6fbd9d32797fa5161d32ca4577586cc10b8b5faf29d674",
+ "sha256": "2e84d75b167fd22891714f918745f7f5671bf2ca5a14c1df33ed788f01dc25c3",
  "notlar": [
-  "Oyunun başında oyun biçimi (Tek kişi, Takımlarla, Sanal oyuncuyla) artık yalnız seçilir; seçilen kartta tik işareti çıkar.",
-  "Oyun seçeneklerinin altında ayrı, büyük bir başlatma düğmesi var: “Oyunu başlat”, “Takımları kur ve başla” ya da “Rakibi seç ve başla”.",
-  "Bütün oyunlarda başlatma düğmesi aynı yerde; “Nasıl oynanır?” sol sütunun altına taşındı."
+  "Hazır oyun sayısı 1071'e çıktı: Din Kültürü 4-12. sınıfların bütün üniteleri, Peygamberimizin Hayatı 5-8, Temel Dini Bilgiler (İslam 1-2), Kur'an-ı Kerim 5-8, Ahlak ve Vatandaşlık Eğitimi 1-2 ve Dinî Günler ve Geceler; her oyun türünden birer örnek “Tanıtım Oyunları” klasöründe.",
+  "Hazır oyunları ⋮ → Düzenle ile istediğiniz gibi değiştirebilir, “Yeni oyun hazırla” ile kendi dersiniz için kendi oyunlarınızı hazırlayabilirsiniz.",
+  "“Dışarıdan oyun ekle”: başka yerde hazırlanmış tek dosyalık oyunları kitaplığınıza ekleyebilirsiniz.",
+  "“Ekran resmi al”: PDF ya da kitap sayfasındaki soruları çerçeveyle seçip art arda soru olarak ekleyebilirsiniz.",
+  "Görünüm penceresinde duvar kağıdı (doğa fotoğrafları ya da kendi resminiz) ve dosya simgesi seçimi.",
+  "Oyun kartlarında sade adlar; ⋮ menüsünde “Oyun bilgileri”. Klasik düzende “Dosyadan ekle” düzeltildi."
  ]
 }
