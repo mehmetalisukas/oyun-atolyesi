@@ -1,15 +1,15 @@
 {
- "no": 23,
- "ad": "v23",
+ "no": 24,
+ "ad": "v24",
  "tarih": "08.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "e7d0e15c8ae340eab6828880396a4db8e9311a40d22027b658094a3d6965206d",
+ "sha256": "471cc56aebd91be801770ef89ad751437474a88f13be8d7d241ab2eb62520c9c",
  "notlar": [
-  "Hazır oyun sayısı 1071'e çıktı: Din Kültürü 4-12. sınıfların bütün üniteleri, Peygamberimizin Hayatı 5-8, Temel Dini Bilgiler (İslam 1-2), Kur'an-ı Kerim 5-8, Ahlak ve Vatandaşlık Eğitimi 1-2 ve Dinî Günler ve Geceler; her oyun türünden birer örnek “Tanıtım Oyunları” klasöründe.",
-  "Hazır oyunları ⋮ → Düzenle ile istediğiniz gibi değiştirebilir, “Yeni oyun hazırla” ile kendi dersiniz için kendi oyunlarınızı hazırlayabilirsiniz.",
-  "“Dışarıdan oyun ekle”: başka yerde hazırlanmış tek dosyalık oyunları kitaplığınıza ekleyebilirsiniz.",
-  "“Ekran resmi al”: PDF ya da kitap sayfasındaki soruları çerçeveyle seçip art arda soru olarak ekleyebilirsiniz.",
-  "Görünüm penceresinde duvar kağıdı (doğa fotoğrafları ya da kendi resminiz) ve dosya simgesi seçimi.",
-  "Oyun kartlarında sade adlar; ⋮ menüsünde “Oyun bilgileri”. Klasik düzende “Dosyadan ekle” düzeltildi."
+  "Hazır oyun sayısı 1121'e çıktı: Din Kültürü 4-8 ve Peygamberimizin Hayatı 5-8'in 42 ünitesinin sonuna birer “Kaçış Odası”; yeni türlerin birer örneği “Tanıtım Oyunları” klasöründe.",
+  "Yeni takım oyunu “Puan Tablosu”: konu sütunlu 100-500 puanlık pano, 5 takıma kadar, şıklı ya da sözlü cevap, kapma hakkı ve çift puan kartları.",
+  "Yeni takım oyunu “Göze Al”: takımlar soruyu görmeden puanlarının bir kısmını göze alır; sürpriz kartlar, kapma hakkı ve büyük final.",
+  "Yeni oyun türleri: “Ben Kimim?”, “Resim Açma”, “Cevap Panosu” ve “Farklı Olanı Bul”.",
+  "Bütün sınıfın birlikte oynadığı “Kaçış Odası” (her açılan kilit anahtar kelimenin bir harfini verir) ve “Dört Köşe”.",
+  "Sanal oyuncu Resim Açma, Farklı Olanı Bul, Göze Al ve Puan Tablosu'nda da var."
  ]
 }
