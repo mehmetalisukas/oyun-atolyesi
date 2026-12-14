@@ -81,7 +81,7 @@ h2{color:#1d2433;font-size:1.35rem}
 <section class="kart"><h2>1. Programı indirin</h2><div class="sec3">
 <div class="sc" style="--c:#c2551d;--l:#fdeee4"><div class="ic">🧩</div><span class="kim">Oyun hazırlayacak öğretmenler için</span><h3>Programın tamamı</h3><p>Kendi oyunlarınızı hazırlar, hazır oyunları düzenlersiniz · rehber ve yardımcı dosyalar dahil</p><a class="git indir-btn" href="https://github.com/mehmetalisukas/oyun-atolyesi/releases/latest/download/Oyun-Atolyesi.zip">⬇ Zip indir<small>24,8 MB</small></a></div>
 <div class="sc" style="--c:#2f55b0;--l:#e8eefb"><div class="ic">🎮</div><span class="kim">Hazır oyunları oynatacaklar için</span><h3>Tek dosya</h3><p>1121 hazır oyun içinde · kurulum yok · akıllı tahtanın masaüstüne koyup çift tıklayın</p><a class="git indir-btn" href="https://github.com/mehmetalisukas/oyun-atolyesi/releases/latest/download/Oyun-Atolyesi.html">⬇ Tek dosya indir<small>9,5 MB</small></a></div>
-<div class="sc" style="--c:#2b8a3e;--l:#e7f5ea"><div class="ic">📱</div><span class="kim">Cep telefonu ve tablet için</span><h3>Hemen aç</h3><p>İndirme yok · yardımcı program yok · doğrudan tarayıcıda açılır</p><a class="git indir-btn" href="Oyun-Atolyesi.html">▶ Tarayıcıda aç<small>Zip gerekmez</small></a></div>
+<div class="sc" style="--c:#2b8a3e;--l:#e7f5ea"><div class="ic">📱</div><span class="kim">Cep telefonu ve tablet için</span><h3>Hemen aç</h3><p>İndirme yok · yardımcı program yok · doğrudan tarayıcıda açılır</p><a class="git indir-btn" href="Oyun-Atolyesi.html" data-sayac="ac">▶ Tarayıcıda aç<small>Zip gerekmez</small></a></div>
 </div><p class="ortala sayac" id="sayac" hidden></p>
 <p class="ortala">İndirme düğmelerine bir kez basmanız yeterli; dosya <b>İndirilenler</b> klasörüne iner.</p>
 <p class="not"><b>Not:</b> Hazırladığınız oyunlar o telefonun tarayıcısında saklanır. Fotoğraftan/PDF'den soru okuma gibi bazı bilgisayar özellikleri telefonda yoktur. Yeni sürümler kendiliğinden gelir. Telefonda kolay açılsın isterseniz Chrome'da <b>üç nokta → Ana ekrana ekle</b> (iPhone'da Safari'de <b>Paylaş → Ana Ekrana Ekle</b>) deyin; telefonu <b>yan çevirmeyi</b> unutmayın.</p>
@@ -103,9 +103,11 @@ h2{color:#1d2433;font-size:1.35rem}
 <p class="alt">Hazırlayan: <b>Mehmet Ali Sukas</b>, DKAB öğretmeni · Görüş ve önerileriniz için: <a href="mailto:mehmetalisukas@gmail.com">mehmetalisukas@gmail.com</a></p>
 </main>
 <script>
-fetch("https://api.github.com/repos/mehmetalisukas/oyun-atolyesi/releases").then(r=>r.json()).then(L=>{
-var n=0;L.forEach(function(r){(r.assets||[]).forEach(function(a){n+=a.download_count||0})});
-var e=document.getElementById("sayac");if(e&&n>0){e.textContent="Şu ana kadar "+n.toLocaleString("tr-TR")+" kez indirildi";e.hidden=false}
+fetch("https://api.github.com/repos/mehmetalisukas/oyun-atolyesi/releases?per_page=100").then(r=>r.json()).then(L=>{
+var n=0,A={};L.forEach(function(r){(r.assets||[]).forEach(function(a){var c=a.download_count||0;n+=c;A[a.name]=(A[a.name]||0)+c})});
+var e=document.getElementById("sayac");if(e&&n>0){e.textContent="Şu ana kadar toplam "+n.toLocaleString("tr-TR")+" kez indirildi";e.hidden=false}
+[].forEach.call(document.querySelectorAll('a[href*="/releases/latest/download/"]'),function(b){var ad=decodeURIComponent(b.getAttribute("href").split("/").pop()),v=A[ad]||0,sm=b.querySelector("small");if(!sm)return;var s=document.createElement("span");s.className="sy";s.textContent=v>0?v.toLocaleString("tr-TR")+" indirme":"Henüz indirilmedi";sm.appendChild(document.createTextNode(" · "));sm.appendChild(s);});
 }).catch(function(){});
 </script>
+<script src="/dkab-etkinlik-setleri/sayac.js"></script>
 </body></html>
