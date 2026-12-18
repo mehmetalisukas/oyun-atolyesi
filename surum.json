@@ -1,15 +1,15 @@
 {
- "no": 25,
- "ad": "v25",
- "tarih": "08.12.2026",
+ "no": 26,
+ "ad": "v26",
+ "tarih": "18.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "d2a647516bf1a9686dca27f94066eb1f8b60644e7fe271b8f2e10b671bea0490",
+ "sha256": "a02d19200861c691b843d211acbbce6a5cd805f90ba47c5b199795092533546e",
  "notlar": [
+  "Dosyadan soru tarama: PDF, Word, TXT ya da sayfa fotoğrafındaki sorular otomatik ayıklanır; soru kökü soruya, şıklar şıklara yerleşir, doğru cevap cevap anahtarından alınır. Taranmış sayfalar yazı okuyucuyla okunur, iki sütunlu deneme sayfaları karışmaz; eklenecek sorular işaretlenerek seçilir.",
   "Çarkıfelek daha heyecanlı: çarkta İflas, Pas, Joker, ×2 (iki kat puan) ve Hediye dilimleri; kurallar oyun sırasında çarkın yanında yazar.",
   "Hazır oyun sayısı 1121'e çıktı: Din Kültürü 4-8 ve Peygamberimizin Hayatı 5-8'in 42 ünitesinin sonuna birer “Kaçış Odası”; yeni türlerin birer örneği “Tanıtım Oyunları” klasöründe.",
   "Yeni takım oyunu “Puan Tablosu”: konu sütunlu 100-500 puanlık pano, 5 takıma kadar, şıklı ya da sözlü cevap, kapma hakkı ve çift puan kartları.",
   "Yeni takım oyunu “Göze Al”: takımlar soruyu görmeden puanlarının bir kısmını göze alır; sürpriz kartlar, kapma hakkı ve büyük final.",
-  "Yeni oyun türleri: “Ben Kimim?”, “Resim Açma”, “Cevap Panosu” ve “Farklı Olanı Bul”.",
-  "Bütün sınıfın birlikte oynadığı “Kaçış Odası” (her açılan kilit anahtar kelimenin bir harfini verir) ve “Dört Köşe”."
+  "Yeni oyun türleri: “Ben Kimim?”, “Resim Açma”, “Cevap Panosu” ve “Farklı Olanı Bul”."
  ]
 }
