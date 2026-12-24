@@ -1,15 +1,15 @@
 {
- "no": 26,
- "ad": "v26",
- "tarih": "18.12.2026",
+ "no": 27,
+ "ad": "v27",
+ "tarih": "24.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "11d95cd5f497d50872fa0ae25ae11fcdfe7caea369b0d83101d1cf65e9ae9567",
+ "sha256": "1c2d89f8884e0ce996d58bf602d4f0eff477706b55d3bab655904129fd094a5d",
  "notlar": [
+  "Hata düzeltmeleri: cevaptan hemen sonra “Duraklat”a basınca oyun artık takılmaz; son saniyede verilen doğru cevap “Süre doldu” sayılmaz; süre göstergesi Kule Kur, Halat Çekme, Basket Atışı ve Zıplayan Kahraman'da kaybolmaz; 5. takımın adı kaydedilir; Kaçış Odası'nda “Bunu geç” kilidi açar; Geri düğmesi oyundan çıkmadan önce sorar.",
   "Dosyadan soru tarama: PDF, Word, TXT ya da sayfa fotoğrafındaki sorular otomatik ayıklanır; soru kökü soruya, şıklar şıklara yerleşir, doğru cevap cevap anahtarından alınır. Taranmış sayfalar yazı okuyucuyla okunur, iki sütunlu deneme sayfaları karışmaz; eklenecek sorular işaretlenerek seçilir.",
   "Çarkıfelek daha heyecanlı: çarkta İflas, Pas, Joker, ×2 (iki kat puan) ve Hediye dilimleri; kurallar oyun sırasında çarkın yanında yazar.",
   "Hazır oyun sayısı 1121'e çıktı: Din Kültürü 4-8 ve Peygamberimizin Hayatı 5-8'in 42 ünitesinin sonuna birer “Kaçış Odası”; yeni türlerin birer örneği “Tanıtım Oyunları” klasöründe.",
   "Yeni takım oyunu “Puan Tablosu”: konu sütunlu 100-500 puanlık pano, 5 takıma kadar, şıklı ya da sözlü cevap, kapma hakkı ve çift puan kartları.",
-  "Yeni takım oyunu “Göze Al”: takımlar soruyu görmeden puanlarının bir kısmını göze alır; sürpriz kartlar, kapma hakkı ve büyük final.",
-  "Yeni oyun türleri: “Ben Kimim?”, “Resim Açma”, “Cevap Panosu” ve “Farklı Olanı Bul”."
+  "Yeni takım oyunu “Göze Al”: takımlar soruyu görmeden puanlarının bir kısmını göze alır; sürpriz kartlar, kapma hakkı ve büyük final."
  ]
 }
