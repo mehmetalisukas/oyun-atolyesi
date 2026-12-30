@@ -1,15 +1,14 @@
 {
- "no": 27,
- "ad": "v27",
- "tarih": "24.12.2026",
+ "no": 28,
+ "ad": "v28",
+ "tarih": "30.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "1c2d89f8884e0ce996d58bf602d4f0eff477706b55d3bab655904129fd094a5d",
+ "sha256": "0d4fd2a2e5c3fd728637f63f6bbbdd2823acbfb8f2f221bc0d474b827daf7e6d",
  "notlar": [
-  "Hata düzeltmeleri: cevaptan hemen sonra “Duraklat”a basınca oyun artık takılmaz; son saniyede verilen doğru cevap “Süre doldu” sayılmaz; süre göstergesi Kule Kur, Halat Çekme, Basket Atışı ve Zıplayan Kahraman'da kaybolmaz; 5. takımın adı kaydedilir; Kaçış Odası'nda “Bunu geç” kilidi açar; Geri düğmesi oyundan çıkmadan önce sorar.",
-  "Dosyadan soru tarama: PDF, Word, TXT ya da sayfa fotoğrafındaki sorular otomatik ayıklanır; soru kökü soruya, şıklar şıklara yerleşir, doğru cevap cevap anahtarından alınır. Taranmış sayfalar yazı okuyucuyla okunur, iki sütunlu deneme sayfaları karışmaz; eklenecek sorular işaretlenerek seçilir.",
-  "Çarkıfelek daha heyecanlı: çarkta İflas, Pas, Joker, ×2 (iki kat puan) ve Hediye dilimleri; kurallar oyun sırasında çarkın yanında yazar.",
-  "Hazır oyun sayısı 1121'e çıktı: Din Kültürü 4-8 ve Peygamberimizin Hayatı 5-8'in 42 ünitesinin sonuna birer “Kaçış Odası”; yeni türlerin birer örneği “Tanıtım Oyunları” klasöründe.",
-  "Yeni takım oyunu “Puan Tablosu”: konu sütunlu 100-500 puanlık pano, 5 takıma kadar, şıklı ya da sözlü cevap, kapma hakkı ve çift puan kartları.",
-  "Yeni takım oyunu “Göze Al”: takımlar soruyu görmeden puanlarının bir kısmını göze alır; sürpriz kartlar, kapma hakkı ve büyük final."
+  "Takımlara eşit soru: Puan Tablosu, Göze Al ve Çarkıfelek'in yeni hazır oyunlarında soru sayısı takım sayısına göre kendiliğinden ayarlanır; her takım aynı sayıda soru cevaplar.",
+  "Hazır oyun sayısı 1247'ye çıktı: Din Kültürü 4-8 ve Peygamberimizin Hayatı 5-8'in 42 ünitesine geniş soru havuzlu yeni Puan Tablosu, Göze Al ve Çarkıfelek eklendi; her ünitede 100'den fazla soru var, her oyunda farklı sorular gelir.",
+  "Bu oyunlarda yeni soru türleri: kutucuklara yazılan cevaplar, eşleştirme, sıralama, gruplama ve birden çok cevaplı sorular. Başlangıç ekranında “Karışık” ya da “Yalnız test” seçilir.",
+  "“+10 sn” düğmesi: süreli oyunlarda sayacın yanındaki düğmeye her basışta o soruya 10 saniye eklenir.",
+  "Puan Tablosu'nda sürpriz kartlar: çift puan, hazine sandığı, paylaşma kartı ve üst üste üç doğruya ödül."
  ]
 }
