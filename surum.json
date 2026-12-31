@@ -1,10 +1,13 @@
 {
- "no": 29,
- "ad": "v29",
+ "no": 30,
+ "ad": "v30",
  "tarih": "31.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "d471333fd2fd0addb6489a20084a0c67f3a7ccfc5bd6596e172f016995fa9368",
+ "sha256": "9fbb641591e758668f48e1cb909e808965c57c2bfcc77c661ef69e3dd0138c97",
  "notlar": [
+  "Takımlı oyunlarda sıranın kimde olduğu artık net: sıra değişince ekranın ortasında takımın adı büyük yazar, sıradaki takımın kartı büyür ve sarı çerçeveyle parlar.",
+  "Puan sırası belirgin: her takımın kartında 1., 2., 3. sıra madalya gibi gösterilir.",
+  "Mavi panoya karışan Mavi Takım yerine Mor Takım, Turkuaz Takım yerine Turuncu Takım geldi.",
   "Puan Tablosu'nda sütunlar kazanım başlığı: Din Kültürü 4-8 ve Peygamberimizin Hayatı 5-8'in 42 ünitesindeki geniş havuzlu Puan Tablosu oyunlarında her sütun bir kazanımın adını taşır, her soru kendi kazanımının altında gelir.",
   "Bu oyunlarda şıklı, kutucuklu, eşleştirmeli ve çok cevaplı sorular her sütunda karışık gelir; kazanımı beşten çok olan ünitelerde her oyunda farklı kazanımlar çıkar.",
   "Peygamberimizin Hayatı 8. sınıfın Puan Tablosu oyunlarına 70 yeni soru eklendi, tek başına anlaşılmayan sorular düzeltildi.",
