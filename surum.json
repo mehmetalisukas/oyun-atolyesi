@@ -1,14 +1,13 @@
 {
- "no": 28,
- "ad": "v28",
- "tarih": "30.12.2026",
+ "no": 29,
+ "ad": "v29",
+ "tarih": "31.12.2026",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "0d4fd2a2e5c3fd728637f63f6bbbdd2823acbfb8f2f221bc0d474b827daf7e6d",
+ "sha256": "d471333fd2fd0addb6489a20084a0c67f3a7ccfc5bd6596e172f016995fa9368",
  "notlar": [
-  "Takımlara eşit soru: Puan Tablosu, Göze Al ve Çarkıfelek'in yeni hazır oyunlarında soru sayısı takım sayısına göre kendiliğinden ayarlanır; her takım aynı sayıda soru cevaplar.",
-  "Hazır oyun sayısı 1247'ye çıktı: Din Kültürü 4-8 ve Peygamberimizin Hayatı 5-8'in 42 ünitesine geniş soru havuzlu yeni Puan Tablosu, Göze Al ve Çarkıfelek eklendi; her ünitede 100'den fazla soru var, her oyunda farklı sorular gelir.",
-  "Bu oyunlarda yeni soru türleri: kutucuklara yazılan cevaplar, eşleştirme, sıralama, gruplama ve birden çok cevaplı sorular. Başlangıç ekranında “Karışık” ya da “Yalnız test” seçilir.",
-  "“+10 sn” düğmesi: süreli oyunlarda sayacın yanındaki düğmeye her basışta o soruya 10 saniye eklenir.",
-  "Puan Tablosu'nda sürpriz kartlar: çift puan, hazine sandığı, paylaşma kartı ve üst üste üç doğruya ödül."
+  "Puan Tablosu'nda sütunlar kazanım başlığı: Din Kültürü 4-8 ve Peygamberimizin Hayatı 5-8'in 42 ünitesindeki geniş havuzlu Puan Tablosu oyunlarında her sütun bir kazanımın adını taşır, her soru kendi kazanımının altında gelir.",
+  "Bu oyunlarda şıklı, kutucuklu, eşleştirmeli ve çok cevaplı sorular her sütunda karışık gelir; kazanımı beşten çok olan ünitelerde her oyunda farklı kazanımlar çıkar.",
+  "Peygamberimizin Hayatı 8. sınıfın Puan Tablosu oyunlarına 70 yeni soru eklendi, tek başına anlaşılmayan sorular düzeltildi.",
+  "Kitaplığınızdaki hazır oyunlar kendiliğinden yenilenir; kendi sorunuzu ya da sütun adınızı eklediğiniz oyunlara dokunulmaz."
  ]
 }
