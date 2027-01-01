@@ -1,11 +1,12 @@
 {
- "no": 34,
- "ad": "v34",
+ "no": 35,
+ "ad": "v35",
  "tarih": "01.01.2027",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "27154bd8911b2eae6e8448477b7ca563c0a9d95daf52f3a58d17140469eeeb25",
+ "sha256": "6dab3347d567f052ef8c73ea6f4b119940ef5e3c24a5d0957c616b6565870c28",
  "notlar": [
-  "Programı internet sitesinden açanlarda tarayıcının (özellikle Safari'nin) eski sürümü göstermesi düzeltildi: yeni sürüm çıkınca sayfa kendiliğinden yenisine geçer, kendi oyunlarınız korunur.",
+  "Penaltı Atışı oyununda gol olunca stadyum coşkusu: tribünün sevinç sesi ve alkış duyulur. Programın sesi kapalıysa çalmaz.",
+  "v34 ile gelenler: programı internet sitesinden açanlarda tarayıcının eski sürümü göstermesi düzeltildi.",
   "v33 ile gelenler: ana sayfadaki oyun bölümünde artık 23 oyun türü var.",
   "v32 ile gelenler: klasörler İlkokul, Ortaokul ve Lise olarak ayrıldı; kendi oyunlarınız ve klasörleriniz korunur.",
   "v31 ile gelenler: hazır oyun sayısı 1857'ye çıktı; bütün ünitelere eksik oyun türleri ve ortak soru havuzu eklendi, sorular her oyunda karışık gelir."
