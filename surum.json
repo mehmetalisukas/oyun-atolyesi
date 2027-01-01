@@ -1,12 +1,12 @@
 {
- "no": 33,
- "ad": "v33",
+ "no": 34,
+ "ad": "v34",
  "tarih": "01.01.2027",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "891c7f53429f0a30e2c34fa5e97e250481af32fb814b84b2455e3fdd734ffd60",
+ "sha256": "27154bd8911b2eae6e8448477b7ca563c0a9d95daf52f3a58d17140469eeeb25",
  "notlar": [
-  "Ana sayfadaki \"Bir oyun türü seçip hemen başlayın\" bölümünde artık 23 oyun var: Puan Tablosu, Göze Al, Çarkıfelek, Penaltı Atışı, Cevap Panosu, Ben Kimim?, Resim Açma, Farklı Olanı Bul, Kaçış Odası ve ötekiler.",
-  "Oyun kutuları her ekran boyunda eşit satırlar halinde dizilir.",
+  "Programı internet sitesinden açanlarda tarayıcının (özellikle Safari'nin) eski sürümü göstermesi düzeltildi: yeni sürüm çıkınca sayfa kendiliğinden yenisine geçer, kendi oyunlarınız korunur.",
+  "v33 ile gelenler: ana sayfadaki oyun bölümünde artık 23 oyun türü var.",
   "v32 ile gelenler: klasörler İlkokul, Ortaokul ve Lise olarak ayrıldı; kendi oyunlarınız ve klasörleriniz korunur.",
   "v31 ile gelenler: hazır oyun sayısı 1857'ye çıktı; bütün ünitelere eksik oyun türleri ve ortak soru havuzu eklendi, sorular her oyunda karışık gelir."
  ]
