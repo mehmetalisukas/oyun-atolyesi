@@ -1,11 +1,12 @@
 {
- "no": 35,
- "ad": "v35",
+ "no": 36,
+ "ad": "v36",
  "tarih": "01.01.2027",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "6dab3347d567f052ef8c73ea6f4b119940ef5e3c24a5d0957c616b6565870c28",
+ "sha256": "67716e83113e28ebf32883861ef0c3d5a966ff6abb99959c995ad02f0fdd21e9",
  "notlar": [
-  "Penaltı Atışı oyununda gol olunca stadyum coşkusu: tribünün sevinç sesi ve alkış duyulur. Programın sesi kapalıysa çalmaz.",
+  "Penaltı Atışı oyununda kaçan ya da kurtarılan penaltıda tribünden \"ooof\" sesi gelir.",
+  "v35 ile gelenler: Penaltı Atışı'nda gol olunca tribünün sevinç sesi ve alkış duyulur.",
   "v34 ile gelenler: programı internet sitesinden açanlarda tarayıcının eski sürümü göstermesi düzeltildi.",
   "v33 ile gelenler: ana sayfadaki oyun bölümünde artık 23 oyun türü var.",
   "v32 ile gelenler: klasörler İlkokul, Ortaokul ve Lise olarak ayrıldı; kendi oyunlarınız ve klasörleriniz korunur.",
