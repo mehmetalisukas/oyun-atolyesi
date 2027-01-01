@@ -1,13 +1,13 @@
 {
- "no": 32,
- "ad": "v32",
+ "no": 33,
+ "ad": "v33",
  "tarih": "01.01.2027",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "8cb53c3aee59a309da1f1f22028e2b8aecbf4e605534ff7fa6536c4d02a17dfd",
+ "sha256": "891c7f53429f0a30e2c34fa5e97e250481af32fb814b84b2455e3fdd734ffd60",
  "notlar": [
-  "Kitaplık klasörleri okul türüne göre ayrıldı: İlkokul (4. sınıf), Ortaokul (5-8. sınıf) ve Lise (9-12. sınıf).",
-  "Ortaokul klasöründe Din Kültürü, Kur'an-ı Kerim, Peygamberimizin Hayatı, Temel Dini Bilgiler, Ahlak ve Vatandaşlık Eğitimi dersleri bir arada.",
-  "Klasörler güncellemeden sonra kendiliğinden yeni düzene geçer; kendi oyunlarınız ve klasörleriniz korunur.",
+  "Ana sayfadaki \"Bir oyun türü seçip hemen başlayın\" bölümünde artık 23 oyun var: Puan Tablosu, Göze Al, Çarkıfelek, Penaltı Atışı, Cevap Panosu, Ben Kimim?, Resim Açma, Farklı Olanı Bul, Kaçış Odası ve ötekiler.",
+  "Oyun kutuları her ekran boyunda eşit satırlar halinde dizilir.",
+  "v32 ile gelenler: klasörler İlkokul, Ortaokul ve Lise olarak ayrıldı; kendi oyunlarınız ve klasörleriniz korunur.",
   "v31 ile gelenler: hazır oyun sayısı 1857'ye çıktı; bütün ünitelere eksik oyun türleri ve ortak soru havuzu eklendi, sorular her oyunda karışık gelir."
  ]
 }
