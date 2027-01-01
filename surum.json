@@ -1,15 +1,15 @@
 {
- "no": 36,
- "ad": "v36",
+ "no": 37,
+ "ad": "v37",
  "tarih": "01.01.2027",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "67716e83113e28ebf32883861ef0c3d5a966ff6abb99959c995ad02f0fdd21e9",
+ "sha256": "6cf841d528c3e4062bbe83023f068513b4d8bc1dc3cea581509642f2ab0ca999",
  "notlar": [
-  "Penaltı Atışı oyununda kaçan ya da kurtarılan penaltıda tribünden \"ooof\" sesi gelir.",
+  "Lise (9-12. sınıf) hazır oyunlarındaki bütün çoktan seçmeli sorular beş şıklı (A-E) oldu.",
+  "v36 ile gelenler: Penaltı Atışı oyununda kaçan ya da kurtarılan penaltıda tribünden \"ooof\" sesi gelir.",
   "v35 ile gelenler: Penaltı Atışı'nda gol olunca tribünün sevinç sesi ve alkış duyulur.",
   "v34 ile gelenler: programı internet sitesinden açanlarda tarayıcının eski sürümü göstermesi düzeltildi.",
   "v33 ile gelenler: ana sayfadaki oyun bölümünde artık 23 oyun türü var.",
-  "v32 ile gelenler: klasörler İlkokul, Ortaokul ve Lise olarak ayrıldı; kendi oyunlarınız ve klasörleriniz korunur.",
-  "v31 ile gelenler: hazır oyun sayısı 1857'ye çıktı; bütün ünitelere eksik oyun türleri ve ortak soru havuzu eklendi, sorular her oyunda karışık gelir."
+  "v32 ile gelenler: klasörler İlkokul, Ortaokul ve Lise olarak ayrıldı; kendi oyunlarınız ve klasörleriniz korunur."
  ]
 }
