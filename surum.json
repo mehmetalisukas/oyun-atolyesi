@@ -1,16 +1,16 @@
 {
- "no": 30,
- "ad": "v30",
- "tarih": "31.12.2026",
+ "no": 31,
+ "ad": "v31",
+ "tarih": "01.01.2027",
  "dosya": "Oyun-Atolyesi.html",
- "sha256": "9fbb641591e758668f48e1cb909e808965c57c2bfcc77c661ef69e3dd0138c97",
+ "sha256": "13bc8a9ed6ce3f13362485c8e428a53a033a57bb294ce5e5a920aa61779c63ad",
  "notlar": [
-  "Takımlı oyunlarda sıranın kimde olduğu artık net: sıra değişince ekranın ortasında takımın adı büyük yazar, sıradaki takımın kartı büyür ve sarı çerçeveyle parlar.",
-  "Puan sırası belirgin: her takımın kartında 1., 2., 3. sıra madalya gibi gösterilir.",
-  "Mavi panoya karışan Mavi Takım yerine Mor Takım, Turkuaz Takım yerine Turuncu Takım geldi.",
-  "Puan Tablosu'nda sütunlar kazanım başlığı: Din Kültürü 4-8 ve Peygamberimizin Hayatı 5-8'in 42 ünitesindeki geniş havuzlu Puan Tablosu oyunlarında her sütun bir kazanımın adını taşır, her soru kendi kazanımının altında gelir.",
-  "Bu oyunlarda şıklı, kutucuklu, eşleştirmeli ve çok cevaplı sorular her sütunda karışık gelir; kazanımı beşten çok olan ünitelerde her oyunda farklı kazanımlar çıkar.",
-  "Peygamberimizin Hayatı 8. sınıfın Puan Tablosu oyunlarına 70 yeni soru eklendi, tek başına anlaşılmayan sorular düzeltildi.",
-  "Kitaplığınızdaki hazır oyunlar kendiliğinden yenilenir; kendi sorunuzu ya da sütun adınızı eklediğiniz oyunlara dokunulmaz."
+  "Yeni oyunlar eklendi: hazır oyun sayısı 1857'ye çıktı. Ortaokul ve lisedeki bütün ünitelerin (Din Kültürü 4-12, Peygamberimizin Hayatı, Kur'an-ı Kerim, Temel Dinî Bilgiler, Ahlak ve Vatandaşlık) sonuna eksik oyun türleri geldi.",
+  "Her ünitede artık Penaltı Atışı, Göze Al, Puan Tablosu, Çarkıfelek, Resim Açma, Ben Kimim?, Cevap Panosu ve Farklı Olanı Bul da var; bir ünitede zaten olan oyun yeniden eklenmedi.",
+  "Ortak soru havuzu: yeni oyunlar ünitenin soru havuzundan beslenir; oyuna her yeni başlayışta sorular karışık ve farklı gelir.",
+  "Kelime oyunlarında (Kelime Avı, Hafıza Kartları, Eşleştir, Adam Asmaca, Bulmaca) aynı ünitenin bütün kavramları ortak kullanılır; soru sayısı az olan oyunlar tamamlandı.",
+  "Bütün hazır oyunlarda sorular her oyunda karışık sırayla gelir.",
+  "Program yavaşlamasın diye sorular oyunlara kopyalanmadı, havuzdan dilim alındı; açılış süresi neredeyse aynı.",
+  "Kitaplığınızdaki hazır oyunlar kendiliğinden yenilenir; kendi sorunuzu eklediğiniz oyunlara dokunulmaz."
  ]
 }
